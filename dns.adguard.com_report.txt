@@ -1,0 +1,72 @@
+% This is the RIPE Database query service.
+% The objects are in RPSL format.
+%
+% The RIPE Database is subject to Terms and Conditions.
+% See https://docs.db.ripe.net/terms-conditions.html
+
+% Note: this output has been filtered.
+%       To receive output for a database update, use the "-B" flag.
+
+% Information related to '2a10:50c0::/29'
+
+% Abuse contact for '2a10:50c0::/29' is 'security@adguard.com'
+
+inet6num:       2a10:50c0::/29
+netname:        CY-ADGUARD-20200818
+country:        CY
+org:            ORG-ASL47-RIPE
+admin-c:        ZOIC1-RIPE
+tech-c:         ZOIC1-RIPE
+status:         ALLOCATED-BY-RIR
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         mnt-cy-adguard-1
+mnt-lower:      mnt-cy-adguard-1
+mnt-routes:     mnt-cy-adguard-1
+created:        2026-10-12T09:16:32Z
+last-modified:  2026-10-12T09:16:32Z
+source:         RIPE
+
+organisation:   ORG-ASL47-RIPE
+org-name:       AdGuard Software Limited
+country:        CY
+reg-nr:         HE332952
+org-type:       LIR
+address:        Anexartisias and Athinon 79, Nora Court Flat/Office 203-205
+address:        3040
+address:        Limassol
+address:        CYPRUS
+phone:          +35725311333
+admin-c:        ADGE-RIPE
+tech-c:         ADGE-RIPE
+abuse-c:        ADGN-RIPE
+mnt-ref:        mnt-cy-adguard-1
+mnt-by:         RIPE-NCC-HM-MNT
+mnt-by:         mnt-cy-adguard-1
+created:        2020-06-17T09:11:01Z
+last-modified:  2026-05-13T07:41:38Z
+source:         RIPE # Filtered
+
+person:         Dmitry Zaytsev
+address:        Office 301, Panayides Building, Chrysanthou Mylona St
+address:        3030
+address:        Limassol
+address:        CYPRUS
+phone:          +35725311333
+nic-hdl:        ZOIC1-RIPE
+mnt-by:         mnt-cy-adguard-1
+created:        2020-08-27T16:57:49Z
+last-modified:  2020-08-27T17:06:22Z
+source:         RIPE # Filtered
+
+% Information related to '2a10:50c0::/48AS212772'
+
+route6:         2a10:50c0::/48
+origin:         AS212772
+mnt-by:         mnt-cy-adguard-1
+created:        2020-09-07T13:53:40Z
+last-modified:  2020-09-07T13:53:40Z
+source:         RIPE
+
+% This query was served by the RIPE Database Query Service version 1.125 (BUSA)
+
+
