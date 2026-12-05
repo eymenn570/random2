@@ -1,0 +1,23 @@
+{
+  "Status": 3 /* NXDOMAIN */,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "9.5.7.0.a.1.8.6.0.0.0.0.0.0.0.0.0.0.0.0.0.2.0.0.0.0.7.4.6.0.6.2.ip6.arpa.",
+      "type": 12 /* PTR */
+    }
+  ],
+  "Authority": [
+    {
+      "name": "0.0.7.4.6.0.6.2.ip6.arpa.",
+      "type": 6 /* SOA */,
+      "TTL": 1800,
+      "data": "leah.ns.cloudflare.com. dns.cloudflare.com. 2391052424 10000 2400 604800 1800"
+    }
+  ],
+  "Comment": "Response from 108.162.193.206."
+}
