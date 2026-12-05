@@ -1,0 +1,4 @@
+https://dnschecker.org:  https://dns.google/resolve?name=9.5.7.0.a.1.8.6.0.0.0.0.0.0.0.0.0.0.0.0.0.2.0.0.0.0.7.4.6.0.6.2.ip6.arpa&type=PTR
+https://8.8.8.8/ (dns.google): https://dns.google/resolve?name=8.8.8.8.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.0.6.8.4.0.6.8.4.1.0.0.2.ip6.arpa&type=PTR
+https://att.com/ https://dns.google/resolve?name=43.155.160.144.in-addr.arpa&type=PTR
+(DNS) dns.adguard.com : https://dns.google/resolve?name=dns.adguard.com&type=PTR
