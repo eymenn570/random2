@@ -1,0 +1,35 @@
+{
+  "Status": 0 /* NOERROR */,
+  "TC": false,
+  "RD": true,
+  "RA": true,
+  "AD": false,
+  "CD": false,
+  "Question": [
+    {
+      "name": "42.36.160.144.in-addr.arpa.",
+      "type": 12 /* PTR */
+    }
+  ],
+  "Answer": [
+    {
+      "name": "42.36.160.144.in-addr.arpa.",
+      "type": 12 /* PTR */,
+      "TTL": 120,
+      "data": "my.atttest.com."
+    },
+    {
+      "name": "42.36.160.144.in-addr.arpa.",
+      "type": 12 /* PTR */,
+      "TTL": 120,
+      "data": "att.com."
+    },
+    {
+      "name": "42.36.160.144.in-addr.arpa.",
+      "type": 12 /* PTR */,
+      "TTL": 120,
+      "data": "att.net."
+    }
+  ],
+  "Comment": "Response from 144.160.20.47."
+}
